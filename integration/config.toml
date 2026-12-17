@@ -1,0 +1,7 @@
+# Defaults. Set theme to "dark", "light" or "mono".
+theme = "dark"
+column_width = 76
+font_size = 16
+focus_intensity = 60
+# "zen", "focus" or "raw"
+default_mode = "zen"
